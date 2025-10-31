@@ -1,0 +1,7 @@
+{
+  "name": "Luyện Nghe Tiếng Anh - Dictation",
+  "description": "Một ứng dụng giúp bạn luyện kỹ năng nghe và viết chính tả tiếng Anh. Lắng nghe một câu, gõ lại những gì bạn nghe được và kiểm tra kết quả ngay lập tức.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
